@@ -2,7 +2,7 @@
 
 🇬🇧 [English](#-english) · 🇹🇷 [Türkçe](#-türkçe)
 
-🔗 **Live demo / Canlı demo:** [CANLI_LINK_BURAYA](CANLI_LINK_BURAYA)
+🔗**Live demo / Canlı demo:** [focus-melisa-netlify-app.netlify.app](https://focus-melisa-netlify-app.netlify.app)
 
 👩‍💻 **Developer / Hazırlayan:** Melisa Çelik
 
