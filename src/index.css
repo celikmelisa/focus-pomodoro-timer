@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+/* Pastel tema renkleri: Tailwind'de bg-pembe, text-gri gibi kullanılır */
+@theme {
+  --color-krem: #fdf6ee;
+  --color-murekkep: #3d3a4b;
+  --color-gri: #7d7890;
+  --color-kum: #f4f0ea;
+
+  --color-pembe: #ec6f86;
+  --color-pembe-koyu: #d24f68;
+  --color-pembe-acik: #ffe1e6;
+  --color-pembe-zemin: #fff5f2;
+
+  --color-nane: #3fa98a;
+  --color-nane-koyu: #2e8a6f;
+  --color-nane-acik: #d3f0e6;
+  --color-nane-zemin: #f1fbf7;
+
+  --color-lavanta: #7b7fe0;
+  --color-lavanta-koyu: #5a5ec9;
+  --color-lavanta-acik: #e1e2fb;
+  --color-lavanta-zemin: #f5f5fe;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--color-krem);
+  color: var(--color-murekkep);
+}
