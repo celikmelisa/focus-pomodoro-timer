@@ -50,7 +50,7 @@ Then open `http://localhost:5173`. To create a production build: `npm run build`
 
 ### 🤖 How AI Was Used
 
-An AI assistant (Claude, Anthropic) was used as a support tool for ideation, design drafts, coding, debugging and drafting this README.
+**Claude** (Anthropic) was used as the AI assistant throughout the project: choosing the idea and planning the screens and data model, generating three design drafts (the pastel one was chosen), writing components, adding the TR / EN language system, debugging, and drafting this README. Details are in the Turkish section below.
 
 ---
 
@@ -144,7 +144,21 @@ Bir odak süresi tamamlandığında `oturumlar` listesine yeni kayıt eklenir; t
 
 ### 🤖 Yapay Zeka Kullanımı
 
-Bu projede yapay zekâ asistanı (Claude, Anthropic) fikir geliştirme, tasarım taslakları, kod yazımı, hata ayıklama ve bu README'nin hazırlanmasında yardımcı araç olarak kullanıldı.
+Bu projede yapay zeka asistanı olarak **Claude** (Anthropic) kullanıldı. Yapay zekanın kullanıldığı aşamalar:
+
+1. **Fikir ve planlama:** Altı farklı proje fikri arasından Pomodoro zamanlayıcısı seçildi. Ekranlar (Zamanlayıcı, İstatistikler, Dersler, Ayarlar) ve LocalStorage veri modeli yapay zekayla birlikte planlandı.
+2. **Tasarım:** Yapay zekadan zamanlayıcı ekranı için üç farklı tasarım taslağı istendi (Domates, Gece, Pastel). Bunlar arasından **pastel** tasarım seçildi; renk paleti Tailwind temasına dönüştürüldü.
+3. **Bileşen üretimi:** Sayaç, dairesel ilerleme halkası, ders formu, ayarlar ve grafik bileşenleri yapay zeka desteğiyle yazıldı. Örnek istem:
+   > "React ve Tailwind ile pastel renkli bir Pomodoro zamanlayıcısı yaz. Odak, kısa mola ve uzun mola modları olsun; süre bitince oturumu LocalStorage'a kaydetsin ve otomatik olarak molaya geçsin."
+4. **Çoklu dil desteği:** Uygulamayı portföyde de kullanabilmek için yapay zekayla bir TR / EN dil sistemi eklendi. Tüm metinler tek bir çeviri dosyasında toplandı; tarih biçimleri, gün adları, süre birimleri (sa/dk – h/min), yüzde işaretinin yeri (%42 – 42%) ve İngilizce tekil/çoğul ekleri dile göre ayarlandı.
+5. **Hata ayıklama:** Üretilen kod test edilirken bulunan ve yapay zekayla düzeltilen hatalar:
+   - "Atla" düğmesi yarım kalan oturumu tamamlanmış gibi kaydediyordu → atlama ayrı bir fonksiyona taşındı.
+   - Sayaç çalışırken ders değiştirilirse oturum eski derse yazılabiliyordu → en güncel fonksiyon `useRef` ile tutuldu.
+   - Ayarlardaki sayı kutusuna yazarken değer hemen en küçük sınıra atlıyordu → − / + düğmeleriyle değiştirilecek şekilde düzenlendi.
+   - Telefonda menü ekrana sığmıyordu ve grafik etiketleri kayboluyordu → 2×2 menü ve sabit etiket aralığı eklendi.
+   - Bayrak emojileri Windows'ta bayrak yerine harf olarak görünüyordu → dil düğmelerinde sadece "TR" / "EN" yazısı kullanıldı.
+6. **Doğrulama:** Her adımda üretilen kod tarayıcıda test edildi (süre birkaç saniyeye indirilerek tüm akış denendi, iki dilde de bütün sayfalar kontrol edildi) ve ekran görüntüleriyle doğrulandı.
+7. **Dokümantasyon:** Bu README dosyasının taslağı yapay zekayla hazırlandı.
 
 ### 📄 Lisans
 
